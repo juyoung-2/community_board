@@ -1,0 +1,27 @@
+# === Eclipse / STS / IntelliJ IDE 관련 ===
+.classpath
+.project
+.settings/
+.springBeans/
+.factorypath
+
+# === 빌드 / 자동 생성 ===
+target/
+.apt_generated/
+.apt_generated_tests/
+
+# === OS / 에디터 ===
+.DS_Store
+Thumbs.db
+*.swp
+
+# === 로그 / 임시 파일 ===
+*.log
+*.tmp
+*.cache
+
+# === 환경 변수 / 보안 ===
+.env
+
+.springBeans/
+
